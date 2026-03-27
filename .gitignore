@@ -1,0 +1,8 @@
+venv/
+chroma_db/
+faiss_index/
+models/
+__pycache__/
+*.gguf
+*.pyc
+.env
